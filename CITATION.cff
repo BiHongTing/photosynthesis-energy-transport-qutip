@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "光合作用中能量输运的 QuTiP 数值复现 / QuTiP reproduction of energy transport in photosynthesis"
+message: "如果使用本复现代码，请引用原硕士论文。"
+type: software
+authors:
+  - family-names: 毕
+    given-names: 宏霆
+    name-particle: ""
+date-released: 2027-01-01
+version: 1.0.0
+license: MIT
+preferred-citation:
+  type: thesis
+  title: "光合作用中能量输运的研究"
+  authors:
+    - family-names: 毕
+      given-names: 宏霆
+  year: 2025
+  thesis-type: masters
+  institution:
+    name: 四川师范大学
