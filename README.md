@@ -142,7 +142,7 @@ H_S=\varepsilon\sigma_z+\Delta\sigma_x,\qquad
 - `results/figures/`：论文图 2–16；
 - `results/tables/`：论文表 2–11，附论文参考值；
 - `results/data/`：全部时间序列和谱密度 CSV；
-- `docs/thesis_comparison.md`：论文数据与本次计算的逐项对照。
+- `docs/实验结果与论文数据对照.md`：论文数据与本次计算的逐项对照。
 
 ## 七、如何运行模拟
 
@@ -175,8 +175,8 @@ photosynthesis-energy-transport-qutip/
 │   └── photosynthesis_energy_transport.ipynb  # 理论模型的 Jupyter 模拟入口
 ├── docs/
 │   ├── 理论推导.md                              # 二能级/四能级详细推导
-│   ├── reproduction_guide.md                    # 公式、参数与代码对应
-│   ├── thesis_comparison.md                     # 论文数据对照
+│   ├── 数值实验过程.md                    # 公式、参数与代码对应
+│   ├── 实验结果与论文数据对照.md                     # 论文数据对照
 │   └── 论文中存在的问题.md                      # 研究复核、问题与修改建议
 ├── results/
 │   ├── figures/                                # 论文图 2–16
@@ -192,7 +192,7 @@ photosynthesis-energy-transport-qutip/
 
 论文中值得进一步澄清或修订的地方，单独整理为：
 
-**[《论文中存在的问题：复现核查记录》](docs/论文中存在的问题.md)**
+**[《论文中存在的问题：研究核查记录》](docs/论文中存在的问题.md)**
 
 包括单位换算口径、强耦合 FFT 频率的解释、效率定义、Sink 与反应产率的区别、
 图表排版，以及部分应用与展望结论的证据边界。
