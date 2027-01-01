@@ -2,7 +2,7 @@
 
 复现环境：**QuTiP 5.3.1 / Python 3.11.9 / Windows**（求解器选项
 `nsteps=100000–200000, atol=1e-9, rtol=1e-7`）。
-运行方式：打开并全部运行 `notebooks/photosynthesis_qutip_reproduction.ipynb`，全部输出见 `results/`。
+运行方式：打开并全部运行 `notebooks/photosynthesis_energy_transport.ipynb`，全部输出见 `results/`。
 
 ## 1. 总体结论
 

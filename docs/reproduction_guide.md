@@ -1,6 +1,6 @@
 # 复现过程详解（公式 → Notebook 代码映射）
 
-本项目只有 **一个复现入口**：`notebooks/photosynthesis_qutip_reproduction.ipynb`。
+本项目只有 **一个复现入口**：`notebooks/photosynthesis_energy_transport.ipynb`。
 Notebook 的第 0 个代码单元包含全部模型和分析函数，后续四个代码单元分别对应
 论文 4.1、4.2、4.3 和第 5 章。
 
@@ -124,7 +124,7 @@ p₊ = N/(2N+1)、p₋ = (N+1)/(2N+1)。换回原基：
 ## 5. 运行与产物
 
 ```bash
-jupyter notebook notebooks/photosynthesis_qutip_reproduction.ipynb
+jupyter notebook notebooks/photosynthesis_energy_transport.ipynb
 ```
 
 选择 **Restart & Run All**。Notebook 已保存执行结果，包含 15 张内嵌图。

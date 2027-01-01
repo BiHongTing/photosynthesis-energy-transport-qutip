@@ -1,13 +1,12 @@
 cff-version: 1.2.0
-title: "光合作用中能量输运的 QuTiP 数值复现 / QuTiP reproduction of energy transport in photosynthesis"
-message: "如果使用本复现代码，请引用原硕士论文。"
+title: "光合作用中能量输运的研究：理论模型与 QuTiP 模拟材料"
+message: "如果使用本项目的模型、代码或研究结果，请引用原硕士论文。"
 type: software
 authors:
   - family-names: 毕
     given-names: 宏霆
-    name-particle: ""
 date-released: 2027-01-01
-version: 1.0.0
+version: 1.1.0
 license: MIT
 preferred-citation:
   type: thesis
